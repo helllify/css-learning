@@ -1,0 +1,24 @@
+body {
+    background-color: red;
+    font-family: sans-serif;
+}
+
+h1 {
+    color: #2ddf5c;
+    font-family: sans-serif;
+}
+
+
+code {
+    font-family: monospace;
+    color: red;
+}
+
+.green {
+    color: green;
+}
+
+ol li {
+    background-color: black;
+    color: white;
+}
