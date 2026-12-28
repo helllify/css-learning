@@ -1,0 +1,23 @@
+html, body {height: 100%;}
+
+* {
+    box-sizing: border-box;
+}
+.box {
+    background-color: blueviolet;
+    padding: 20px;
+    margin: 0px; 
+    border: 8px solid black;
+    display: inline-block;
+}
+
+.box-1 {
+    height: 300px;
+    width: 50%;
+    display: none;
+}
+
+.box-2 {
+    height: 300px;
+    width: 50%;
+}
