@@ -8,7 +8,7 @@ body {
 }
 
 #product-overview {
-    background-color: #ff1b68;
+    background: url('path/to/your/image.jpg');
     padding: 30px;
     height: 528px;
     width: 100%;
@@ -21,4 +21,60 @@ body {
 #product-overview h1 {
     color: white;
     font-family: 'Anton', sans-serif;
+}
+
+.main-header {
+    width: 100%;
+    background-color: #2ddf5c;
+    color: white;
+}
+
+.main-header > div {
+    display: inline-block;
+    padding: 0;
+    width: 23%;
+    vertical-align: middle;
+
+}
+
+.main-header__brand {
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 24px;
+
+}
+
+.main-nav {
+    display: inline-block;
+    width: 75%;
+    text-align: right;
+    vertical-align: middle;
+}
+
+.main-nav__items {
+    padding: 0px;
+    margin: 0px;
+    list-style: none;
+}
+
+.main-nav__item {
+    display: inline-block;
+    padding: 20px;
+}
+
+.main-nav__item a {
+    text-decoration: none;
+}
+
+.main-nav__item a:hover,
+.main-nav__item a:focus {
+    color: white;
+}
+
+.main-nav__item--cta a {
+    background-color: #ff1b68;
+    border-radius: 5px;
+    padding: 8px;
+    border-radius: 8px;
 }
