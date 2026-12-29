@@ -1,0 +1,25 @@
+html, body {
+    height: 100%;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.box {
+    background-color: blueviolet;
+    padding: 10px 30px 30px 40px;
+    margin: 10px 4px 20px 6px;
+    display: inline-block;
+    height: 300px;
+    width: calc(50% - 10px);
+}
+
+.box-1 {
+    /* display: none; */
+}
+
+div:last-of-type:hover {
+    background-color: orange;
+    color: white;
+}
